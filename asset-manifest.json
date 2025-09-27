@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/blackjack_simulator/static/css/main.1c1f88ed.css",
+    "main.js": "/blackjack_simulator/static/js/main.85849749.js",
+    "static/js/453.df7bad09.chunk.js": "/blackjack_simulator/static/js/453.df7bad09.chunk.js",
+    "index.html": "/blackjack_simulator/index.html",
+    "main.1c1f88ed.css.map": "/blackjack_simulator/static/css/main.1c1f88ed.css.map",
+    "main.85849749.js.map": "/blackjack_simulator/static/js/main.85849749.js.map",
+    "453.df7bad09.chunk.js.map": "/blackjack_simulator/static/js/453.df7bad09.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1c1f88ed.css",
+    "static/js/main.85849749.js"
+  ]
+}
